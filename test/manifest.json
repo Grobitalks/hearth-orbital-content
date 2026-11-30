@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 19,
- "published": "2026-11-30T15:53:22.115Z",
+ "version": 20,
+ "published": "2026-11-30T16:11:41.851Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -18,16 +18,16 @@
   },
   "news": {
    "enabled": true,
-   "posts": 4,
+   "posts": 5,
    "motd": true,
    "files": [
     {
      "file": "news.json",
-     "sha": "91fc9c60bb9c21492dbdb8b597e4dbecaf0de97b",
-     "bytes": 5849
+     "sha": "c9264866cd07a6135da7696f99e821ad9f128470",
+     "bytes": 7283
     }
    ],
-   "sha": "7d248ec3c1e3"
+   "sha": "265b9c7812a3"
   },
   "lines": {
    "enabled": true,
@@ -55,15 +55,15 @@
   },
   "stationlog": {
    "enabled": true,
-   "entries": 4,
+   "entries": 5,
    "files": [
     {
      "file": "stationlog.json",
-     "sha": "d82644e2b4bf99b13617eb99fa787fa8bb1a15a2",
-     "bytes": 9302
+     "sha": "302abc156a8438a9fc4bac873feef4b7381a7229",
+     "bytes": 10938
     }
    ],
-   "sha": "1a072ab0853f"
+   "sha": "914ab28a0e3e"
   },
   "playlists": {
    "enabled": true,
@@ -141,7 +141,16 @@
  },
  "slots": {
   "gallery": [],
-  "news": [],
+  "news": [
+   {
+    "n": 1,
+    "file": "news/01a.jpg",
+    "sha": "684c24739d1d2fa256fe98a924afa1ec304926fd",
+    "w": 1280,
+    "h": 720,
+    "bytes": 141269
+   }
+  ],
   "community": []
  }
 }
