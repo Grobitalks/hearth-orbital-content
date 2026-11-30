@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 22,
- "published": "2026-11-30T16:36:48.151Z",
+ "version": 23,
+ "published": "2026-11-30T18:28:58.530Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -98,26 +98,26 @@
    "files": [
     {
      "file": "community.json",
-     "sha": "e75b998f00d3134681d7d1ed8709d7da2facb2c5",
-     "bytes": 1041
+     "sha": "a67c8989c9cb852ff4ff5a421c20ffca7d73e628",
+     "bytes": 1028
     }
    ],
-   "sha": "8c797800464e"
+   "sha": "7ea4d1a6f132"
   },
   "worldroles": {
    "enabled": true,
    "admins": 1,
    "moderators": 1,
-   "vips": 2,
+   "vips": 1,
    "blocked": 0,
    "files": [
     {
      "file": "roles.json",
-     "sha": "15f01d590249f7f7802d6b9642472e5a2ba5fda6",
-     "bytes": 195
+     "sha": "c2298ec33f0392b7633a26e964ae2c64dcb083ca",
+     "bytes": 187
     }
    ],
-   "sha": "0ceeaca577d1"
+   "sha": "bb43d5fc91cb"
   },
   "supporters": {
    "enabled": true,
@@ -127,8 +127,8 @@
    "files": [
     {
      "file": "supporters.json",
-     "sha": "bc7410438a1af213f88e0bdb1465943499645f64",
-     "bytes": 534
+     "sha": "f673da5e317fb80edf1b944216214cd458839ab0",
+     "bytes": 526
     },
     {
      "file": "perks.json",
@@ -136,7 +136,7 @@
      "bytes": 1052
     }
    ],
-   "sha": "cfbab67aaebf"
+   "sha": "876eed176ed3"
   }
  },
  "slots": {
