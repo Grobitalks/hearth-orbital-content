@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 21,
- "published": "2026-11-30T16:17:26.375Z",
+ "version": 22,
+ "published": "2026-11-30T16:36:48.151Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -122,21 +122,21 @@
   "supporters": {
    "enabled": true,
    "supporters": 0,
-   "tiers": 0,
+   "tiers": 3,
    "members": 2,
    "files": [
     {
      "file": "supporters.json",
-     "sha": "ff6112a0d0db50fd371a86fa288b157a1956eb9d",
-     "bytes": 106
+     "sha": "bc7410438a1af213f88e0bdb1465943499645f64",
+     "bytes": 534
     },
     {
      "file": "perks.json",
-     "sha": "3f945fcb296113e4baad833d9ae6414bbb27c72a",
-     "bytes": 738
+     "sha": "6f96aa87ddfabae3a8cf578c912f0bdc3a248d15",
+     "bytes": 1052
     }
    ],
-   "sha": "b2925b8690be"
+   "sha": "cfbab67aaebf"
   }
  },
  "slots": {
