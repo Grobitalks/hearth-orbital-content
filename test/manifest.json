@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 29,
- "published": "2026-12-03T18:36:13.766Z",
+ "version": 30,
+ "published": "2026-12-03T18:54:30.554Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -59,11 +59,11 @@
    "files": [
     {
      "file": "stationlog.json",
-     "sha": "68d26261dc7a319dca4401eb51a222ad8b13f7dd",
-     "bytes": 12726
+     "sha": "a084e11d511ae2a94a6e3bc38ed73b674294f43b",
+     "bytes": 12727
     }
    ],
-   "sha": "7e600a2205fd"
+   "sha": "d04b43a5ebfa"
   },
   "playlists": {
    "enabled": true,
