@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 35,
- "published": "2026-12-06T18:41:26.480Z",
+ "version": 36,
+ "published": "2026-12-07T17:45:38.025Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -23,11 +23,11 @@
    "files": [
     {
      "file": "news.json",
-     "sha": "ee017a4e2200a3429fed5a8914689e70677133f5",
-     "bytes": 7399
+     "sha": "ba843160aaacccfc565c4f3e59ab3b553b99d66e",
+     "bytes": 7372
     }
    ],
-   "sha": "a7f33197de5e"
+   "sha": "b08cfd6533d2"
   },
   "lines": {
    "enabled": true,
@@ -55,15 +55,15 @@
   },
   "stationlog": {
    "enabled": true,
-   "entries": 8,
+   "entries": 9,
    "files": [
     {
      "file": "stationlog.json",
-     "sha": "91f7f1bca6456ac422384bb4557d1965afd52305",
-     "bytes": 12894
+     "sha": "b56c90acae6948adfcc5476bde991262bce9cbc9",
+     "bytes": 13019
     }
    ],
-   "sha": "7f3f19907071"
+   "sha": "bbed0c8f1227"
   },
   "playlists": {
    "enabled": true,
@@ -81,15 +81,15 @@
   "credits": {
    "enabled": true,
    "sections": 9,
-   "sounds": 167,
+   "sounds": 149,
    "files": [
     {
      "file": "credits.json",
-     "sha": "ef34d169c465d572dd17639d897e485797b797d7",
-     "bytes": 26876
+     "sha": "bd3e01b615cedff7020a87253390b5484d0192f4",
+     "bytes": 25593
     }
    ],
-   "sha": "977c9be50be2"
+   "sha": "0cbf5c7ca3ab"
   },
   "community": {
    "enabled": true,
@@ -144,31 +144,39 @@
   "news": [
    {
     "n": 1,
-    "file": "news/01b.jpg",
+    "file": "news/01a.jpg",
+    "sha": "1da74229a9e6b7669ff9b41a2021f42591381aea",
+    "w": 1280,
+    "h": 720,
+    "bytes": 117129
+   },
+   {
+    "n": 2,
+    "file": "news/02b.jpg",
     "sha": "f29fba15caaaa37d08d7b59edf8f70696276f3d7",
     "w": 1280,
     "h": 720,
     "bytes": 119110
    },
    {
-    "n": 2,
-    "file": "news/02a.jpg",
+    "n": 3,
+    "file": "news/03a.jpg",
     "sha": "33ae1e8bb47b0486b4ca12926de92d3161456e38",
     "w": 1280,
     "h": 720,
     "bytes": 113342
    },
    {
-    "n": 3,
-    "file": "news/03b.jpg",
+    "n": 4,
+    "file": "news/04b.jpg",
     "sha": "fee2dec06abeb3a0222bea67f4ec94eabf487259",
     "w": 1280,
     "h": 720,
     "bytes": 118378
    },
    {
-    "n": 4,
-    "file": "news/04a.jpg",
+    "n": 5,
+    "file": "news/05a.jpg",
     "sha": "684c24739d1d2fa256fe98a924afa1ec304926fd",
     "w": 1280,
     "h": 720,
