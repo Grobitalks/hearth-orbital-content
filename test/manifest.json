@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 38,
- "published": "2026-12-07T17:49:52.796Z",
+ "version": 39,
+ "published": "2026-12-07T17:51:04.948Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -23,11 +23,11 @@
    "files": [
     {
      "file": "news.json",
-     "sha": "f87516261770480e7f2ff3eba206040f764fc95a",
+     "sha": "c355590959e90456494c1c85b431830b21d1443e",
      "bytes": 7350
     }
    ],
-   "sha": "235649d0ac20"
+   "sha": "a479bce32e26"
   },
   "lines": {
    "enabled": true,
