@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 43,
- "published": "2026-12-11T20:33:56.799Z",
+ "version": 44,
+ "published": "2026-12-11T21:55:27.041Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -132,11 +132,11 @@
     },
     {
      "file": "perks.json",
-     "sha": "b2120a225e5f6ead1d36f4916ea214ae71e1d1a2",
-     "bytes": 2347
+     "sha": "7b8ccdf62b50d3dfe19549d45b8b54c33ce969b1",
+     "bytes": 2404
     }
    ],
-   "sha": "ebf45eb3c1f0"
+   "sha": "f48ce4d07668"
   }
  },
  "slots": {
