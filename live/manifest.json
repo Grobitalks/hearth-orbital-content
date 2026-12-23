@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 82,
- "published": "2026-12-22T22:25:20.013Z",
+ "version": 83,
+ "published": "2026-12-23T19:58:20.201Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -18,28 +18,28 @@
   },
   "news": {
    "enabled": true,
-   "posts": 5,
+   "posts": 6,
    "motd": true,
    "files": [
     {
      "file": "news.json",
-     "sha": "7aeda1cb30ac83344ce2f53672e6abefa333db90",
-     "bytes": 7239
+     "sha": "06e281d81cc6f4a46650730e27da675846b9e212",
+     "bytes": 7998
     }
    ],
-   "sha": "04ad204c5d32"
+   "sha": "ab5728500350"
   },
   "lines": {
    "enabled": true,
-   "lines": 532,
+   "lines": 533,
    "files": [
     {
      "file": "lines.json",
-     "sha": "842d914aaf6a131f875cfa2a6ac47fd596bac210",
-     "bytes": 66637
+     "sha": "3f746f4df09f3ce5b0cf78eec158bda0c3fd87c1",
+     "bytes": 66782
     }
    ],
-   "sha": "c6665927b811"
+   "sha": "6ab2b39bb468"
   },
   "events": {
    "enabled": true,
@@ -59,11 +59,11 @@
    "files": [
     {
      "file": "stationlog.json",
-     "sha": "52e4770352c1fce0f9e9a831912b53368bf185c4",
-     "bytes": 13116
+     "sha": "4411cf1196715170bca7c89268afab1ab1baeba2",
+     "bytes": 13128
     }
    ],
-   "sha": "f28a32b7e93d"
+   "sha": "5544978f939d"
   },
   "playlists": {
    "enabled": true,
@@ -144,43 +144,43 @@
   "news": [
    {
     "n": 1,
-    "file": "news/01a.jpg",
+    "file": "news/01b.jpg",
+    "sha": "a76eda83fa8df5c0d61a2ec0d61f64871fecab8c",
+    "w": 1280,
+    "h": 720,
+    "bytes": 129555
+   },
+   {
+    "n": 2,
+    "file": "news/02b.jpg",
     "sha": "d6b4bfca36a0c53d92c4a7684a75d5e953cab1a2",
     "w": 1280,
     "h": 720,
     "bytes": 131567
    },
    {
-    "n": 2,
-    "file": "news/02a.jpg",
+    "n": 3,
+    "file": "news/03a.jpg",
     "sha": "c0ece5e6aec2a0c2fcb1f47ebb157980a165d82b",
     "w": 1280,
     "h": 720,
     "bytes": 100366
    },
    {
-    "n": 3,
-    "file": "news/03b.jpg",
+    "n": 4,
+    "file": "news/04b.jpg",
     "sha": "596fe03091c318cda2bda713c45bcc558daf4ae8",
     "w": 1280,
     "h": 720,
     "bytes": 135896
    },
    {
-    "n": 4,
-    "file": "news/04a.jpg",
+    "n": 5,
+    "file": "news/05a.jpg",
     "sha": "974d2eef4774eecef3297acee984b44f542a1f49",
     "w": 1280,
     "h": 720,
     "bytes": 119864
-   },
-   {
-    "n": 5,
-    "file": "news/05b.jpg",
-    "sha": "45703de4118ccb095c5099cd1dddf945d350c61b",
-    "w": 1280,
-    "h": 720,
-    "bytes": 105058
    }
   ],
   "community": []
