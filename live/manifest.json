@@ -1,20 +1,20 @@
 {
  "format": 1,
- "version": 88,
- "published": "2026-12-25T00:47:26.586Z",
+ "version": 89,
+ "published": "2026-12-25T22:02:23.361Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
    "enabled": true,
-   "pictures": 0,
+   "pictures": 1,
    "files": [
     {
      "file": "gallery.json",
-     "sha": "a365be5a3c29574f9dee07b4f66a078f81732a07",
-     "bytes": 101
+     "sha": "e4c248c70aa00607a67c83a4c09387d55a03491e",
+     "bytes": 235
     }
    ],
-   "sha": "d597f93ab552"
+   "sha": "42ee109d35bb"
   },
   "news": {
    "enabled": true,
@@ -140,7 +140,16 @@
   }
  },
  "slots": {
-  "gallery": [],
+  "gallery": [
+   {
+    "n": 1,
+    "file": "gallery/01a.jpg",
+    "sha": "a12499990fc13b42947df1576febb4a2cab27d0e",
+    "w": 1024,
+    "h": 1024,
+    "bytes": 97516
+   }
+  ],
   "news": [
    {
     "n": 1,
