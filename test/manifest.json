@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 91,
- "published": "2026-12-26T20:51:43.686Z",
+ "version": 92,
+ "published": "2026-12-28T20:29:14.051Z",
  "note": "Hearth Orbital world content. Compare 'version' and each module 'sha' with what you loaded; reload only what changed.",
  "modules": {
   "gallery": {
@@ -23,11 +23,11 @@
    "files": [
     {
      "file": "news.json",
-     "sha": "9fbe211e282ca48a4e5d965b5d9970f96bbc561b",
-     "bytes": 8213
+     "sha": "1ecaff5b98a063e1c09a32ffb6f71c963776d01d",
+     "bytes": 8083
     }
    ],
-   "sha": "06ce210250d7"
+   "sha": "ec1e3ea78079"
   },
   "lines": {
    "enabled": true,
@@ -59,11 +59,11 @@
    "files": [
     {
      "file": "stationlog.json",
-     "sha": "ee013b7bdbd5d38883ac145371b212eb22acff1f",
-     "bytes": 12970
+     "sha": "466271a60808036757d767c8e8ee9e6a68bc9210",
+     "bytes": 13088
     }
    ],
-   "sha": "ab9caa2d4c12"
+   "sha": "0edcda80b236"
   },
   "playlists": {
    "enabled": true,
@@ -153,43 +153,43 @@
   "news": [
    {
     "n": 1,
-    "file": "news/01b.jpg",
+    "file": "news/01a.jpg",
+    "sha": "188f7648e7fbea81075b8a0ac02a361fdca73f41",
+    "w": 1280,
+    "h": 720,
+    "bytes": 122243
+   },
+   {
+    "n": 2,
+    "file": "news/02a.jpg",
     "sha": "05e2d0c84612ee3941431b4de078d75b553e225e",
     "w": 1280,
     "h": 720,
     "bytes": 124805
    },
    {
-    "n": 2,
-    "file": "news/02b.jpg",
+    "n": 3,
+    "file": "news/03b.jpg",
     "sha": "45cc5ca3ca0a6302cfafbfb95de8cb5eccb7afb8",
     "w": 1280,
     "h": 720,
     "bytes": 121941
    },
    {
-    "n": 3,
-    "file": "news/03a.jpg",
+    "n": 4,
+    "file": "news/04a.jpg",
     "sha": "a76eda83fa8df5c0d61a2ec0d61f64871fecab8c",
     "w": 1280,
     "h": 720,
     "bytes": 129555
    },
    {
-    "n": 4,
-    "file": "news/04b.jpg",
+    "n": 5,
+    "file": "news/05b.jpg",
     "sha": "d6b4bfca36a0c53d92c4a7684a75d5e953cab1a2",
     "w": 1280,
     "h": 720,
     "bytes": 131567
-   },
-   {
-    "n": 5,
-    "file": "news/05a.jpg",
-    "sha": "c0ece5e6aec2a0c2fcb1f47ebb157980a165d82b",
-    "w": 1280,
-    "h": 720,
-    "bytes": 100366
    }
   ],
   "community": []
